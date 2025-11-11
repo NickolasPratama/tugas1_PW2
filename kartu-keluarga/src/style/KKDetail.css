@@ -1,0 +1,93 @@
+/* Styling Utama Halaman */
+.kk-container {
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto; /* Tengah di layar */
+    font-family: Arial, sans-serif;
+}
+
+/* Bagian Header KK (Nomor KK, Kepala Keluarga, Alamat) */
+.kk-header h1 {
+    font-size: 24px;
+    border-bottom: 2px solid #0056b3; /* Garis biru di bawah judul */
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    color: #0056b3;
+}
+
+.kk-info p {
+    margin: 5px 0;
+    line-height: 1.6;
+}
+
+.kk-info strong {
+    display: inline-block;
+    width: 150px; /* Lebar tetap untuk label */
+    font-weight: bold;
+    color: #333;
+}
+
+/* Styling Tabel Anggota Keluarga */
+.anggota-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.anggota-table th, .anggota-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.anggota-table th {
+    background-color: #f2f2f2;
+    color: #333;
+    font-weight: 600;
+}
+
+/* Styling Baris Input (Tambah Anggota) */
+.tambah-anggota-form {
+    display: flex;
+    gap: 10px; /* Jarak antar input */
+    margin-top: 20px;
+    align-items: center;
+}
+
+.tambah-anggota-form input, .tambah-anggota-form select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    flex-grow: 1; /* Membuat input tumbuh mengisi ruang */
+    min-width: 100px; /* Batasan lebar minimal */
+}
+
+.tambah-anggota-form button {
+    padding: 8px 15px;
+    background-color: #28a745; /* Warna hijau untuk tombol Simpan */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Styling Tombol Aksi (Edit/Hapus) */
+.action-button {
+    padding: 5px 10px;
+    margin-right: 5px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.edit-btn {
+    background-color: #007bff; /* Biru */
+    color: white;
+}
+
+.hapus-btn {
+    background-color: #dc3545; /* Merah */
+    color: white;
+}

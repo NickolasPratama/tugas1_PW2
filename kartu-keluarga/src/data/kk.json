@@ -1,0 +1,16 @@
+{
+  "kkNumber": "3272071604130001",
+  "kepalaKeluarga": "Nama Kepala",
+  "alamat": "Jl. Contoh No. 12",
+  "anggota": [
+    {
+      "id": 1,
+      "nama": "Anggota 1",
+      "nik": "3201234567890001",
+      "jk": "L",
+      "tempatLahir": "Bandung",
+      "tanggalLahir": "1990-01-01",
+      "statusKeluarga": "Kepala Keluarga"
+    }
+  ]
+}
